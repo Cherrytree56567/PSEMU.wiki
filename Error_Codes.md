@@ -7,3 +7,4 @@
 | 54          | Memory access out of bounds.                |
 | 55          | Address must be halfword-aligned.           |
 | 56          | Address out of range.                       |
+| 57          | Break                                       |
