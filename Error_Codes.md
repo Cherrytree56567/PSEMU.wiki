@@ -8,3 +8,4 @@
 | 55          | Address must be halfword-aligned.           |
 | 56          | Address out of range.                       |
 | 57          | Break                                       |
+| 58          | SysCall                                     |
