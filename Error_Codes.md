@@ -9,3 +9,4 @@
 | 56          | Address out of range.                       |
 | 57          | Break                                       |
 | 58          | SysCall                                     |
+| 59          | Co-Processor Error                          |
