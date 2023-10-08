@@ -10,3 +10,4 @@
 | 57          | Break                                       |
 | 58          | SysCall                                     |
 | 59          | Co-Processor Error                          |
+| 60          | Illegal Instruction                         |
